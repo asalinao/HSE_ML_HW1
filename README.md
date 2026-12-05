@@ -191,7 +191,7 @@ Feature Engineering заметно улучшил прогнозы без сме
 Дополнительно предложена метрика, учитывающая, что недопрогноз хуже перепрогноза:
 
 $$
-\operatorname{asymmetricRMSE}(y, \hat y)
+\mathrm{asymmetricRMSE}(y, \hat y)
 = \sqrt{\frac{1}{n}\sum_{i=1}^{n} w_i(\hat y_i-y_i)^2},
 \qquad
 w_i = \begin{cases}
